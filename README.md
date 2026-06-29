@@ -192,6 +192,4 @@ This project demonstrates practical experience with:
 
 **Abdullah Dahri**
 
-Software Engineering Student
 
-GitHub: https://github.com/<your-github-username>
